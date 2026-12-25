@@ -20,7 +20,7 @@ This crate follows existing standards and data. It does not define its own:
   provider is found by the domain of its MX host.
 - **RFC 6186** (SRV records for IMAP and submission) and **Microsoft Autodiscover** belong to the discovery order but
   are **not implemented yet**. The caller runs the order.
-- The [`url`](https://crates.io/crates/url) crate parses URLs; nothing else is a dependency.
+- The [`roxmltree`](https://crates.io/crates/roxmltree) crate parses XML (`allow_dtd: false`) and the [`url`](https://crates.io/crates/url) crate parses URLs; nothing else is a dependency.
 
 What it adds:
 - a **strict, bounded XML parser** for autoconfig documents: no DTD, no entities, no external references, and limits on

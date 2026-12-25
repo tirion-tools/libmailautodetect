@@ -8,7 +8,11 @@ license = "MIT"
 publish = false
 
 [dependencies]
+roxmltree = "=0.21.3"
 url = "=2.5.9"
+
+[build-dependencies]
+roxmltree = "=0.21.3"
 
 [features]
 # The built-in provider table compiled from an ISPDB snapshot (build.rs; MAILAUTODETECT_ISPDB_DIR).

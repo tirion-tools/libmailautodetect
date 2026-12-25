@@ -26,4 +26,5 @@ with it.
 Dependencies are not vendored: they are fetched at build time (Rust crates from crates.io, pinned in `Cargo.lock`) under their own licences, and the gate
 checks their licences (`cargo deny`, `deny.toml`). Nothing from them is redistributed in this repository.
 
-- [url](https://crates.io/crates/url) (MIT or Apache-2.0) is the only runtime dependency.
+- [roxmltree](https://crates.io/crates/roxmltree) (MIT or Apache-2.0) parses XML into a read-only tree (`allow_dtd: false`).
+- [url](https://crates.io/crates/url) (MIT or Apache-2.0) parses and validates fetch URLs.
